@@ -1,0 +1,26 @@
+{
+  "pages": [
+    {
+      "path": "pages/form/form",
+      "style": { "navigationBarTitleText": "录入" }
+    },
+    {
+      "path": "pages/list/list",
+      "style": { "navigationBarTitleText": "清单" }
+    },
+    {
+      "path": "pages/report/report",
+      "style": { "navigationBarTitleText": "报表" }
+    }
+  ],
+  "tabBar": {
+    "color": "#666",
+    "selectedColor": "#007aff",
+    "list": [
+      { "pagePath": "pages/form/form", "text": "录入" },
+      { "pagePath": "pages/list/list", "text": "清单" },
+      { "pagePath": "pages/report/report", "text": "报表" }
+    ]
+  },
+  "condition": { "current": 0 }
+}

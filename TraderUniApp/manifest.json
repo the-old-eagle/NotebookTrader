@@ -1,0 +1,10 @@
+{
+  "name": "高总智能管家",
+  "appid": "__UNI__1F5A075",
+  "versionName": "1.0.0",
+  "versionCode": 100,
+  "app-plus": {
+    "compatible": { "ignoreVersion": true },
+    "distribute": { "android": { "minSdkVersion": 21, "targetSdkVersion": 34 } }
+  }
+}
